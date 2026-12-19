@@ -2,7 +2,7 @@
 
 ![Front view](doc/front.jpg)
 
-[![Build test](https://github.com/Crem2y/pico-console-v2/actions/workflows/build_test.yml/badge.svg)](https://github.com/Crem2y/pico-console-v2/actions/workflows/build_test.yml)
+[![Build test](https://github.com/Crem2y/pico-console-v2-bootloader/actions/workflows/build_test.yml/badge.svg)](https://github.com/Crem2y/pico-console-v2-bootloader/actions/workflows/build_test.yml)
 
 [Showcase (YouTube)](https://youtu.be/UDwyUTwtObc)
 
