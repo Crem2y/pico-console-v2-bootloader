@@ -31,7 +31,7 @@ The menu allows users to select and boot firmware from the available partitions.
 | 1 | 512 KiB | Application 0 |
 | 2 | 512 KiB | Application 1 |
 | 3 | 512 KiB | Application 2 |
-| - | 256 KiB | EmpUnallocated |
+| - | 256 KiB | Unallocated |
 
 ### Boot Menu
 
@@ -86,8 +86,8 @@ git clone --recurse-submodules https://github.com/Crem2y/pico-console-v2-bootloa
 ### How to upload application firmware
 - You MUST need [picotool](https://github.com/raspberrypi/picotool) to flash partition.
 - partition num :
-    - `0` : Bootloader
-    - `1` : 
+    - `0` : Bootloader (Don't use this)
+    - `1` - `3` : Partition 1 - 3
 ```bash
 picotool load {Firmware (ex. firmware.uf2)} --partition {partition num}
 ```
