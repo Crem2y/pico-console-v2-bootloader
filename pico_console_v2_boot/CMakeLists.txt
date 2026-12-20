@@ -35,7 +35,7 @@ project(pico_console_bootloader C CXX ASM)
 
 set(SW_VERSION_MAJOR 1)
 set(SW_VERSION_MINOR 0)
-set(SW_VERSION_PATCH 0)
+set(SW_VERSION_PATCH 1)
 
 # clock setup. if changed, you must (re)configure the cmake.
 #add_compile_definitions(SYS_CLK_MHZ=200) # set clock to 200MHz (RP2040 maximum clock)
@@ -44,7 +44,7 @@ add_compile_definitions(SYS_CLK_MHZ=150) # set clock to 150MHz (RP2350 default c
 pico_sdk_init()
 
 add_executable(${PROJECT_NAME}
-  src/hw_test_v2.cpp
+  src/v2_bootloader.cpp
   src/hw_config.c
 )
 

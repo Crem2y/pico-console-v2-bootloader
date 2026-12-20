@@ -1,6 +1,6 @@
 // headers
 #include "common.h"
-#include "hw_test.hpp"
+#include "v2_bootloader.hpp"
 #include "v2_hw_def.h"
 
 #include "pico/bootrom.h"
@@ -302,9 +302,9 @@ main_menu_loop:
     Graphic.setTextSize(2);
     Graphic.setCursor(0,0);
     Graphic.print(" System info\n");
-    Graphic.print(" Boot to partion 1\n");
-    Graphic.print(" Boot to partion 2\n");
-    Graphic.print(" Boot to partion 3\n");
+    Graphic.print(" Boot to partition 1\n");
+    Graphic.print(" Boot to partition 2\n");
+    Graphic.print(" Boot to partition 3\n");
     Graphic.print(" Boot to bootrom\n");
 
     Graphic.setTextSize(1);
